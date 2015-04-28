@@ -1,4 +1,4 @@
-This Wiki captures information learned about Opendaylight (ODL) and branded ODL distributions while doing application development, also BVC tools like pybvc and pybvcsamples.
+This Wiki captures information learned about Opendaylight (ODL) and branded ODL distributions (BVC) while doing application development, also BVC tools like pybvc and pybvcsamples. Finally anything about devices connecting to ODL/BVC.
 
 #Brocade Vyatta Controller
 
