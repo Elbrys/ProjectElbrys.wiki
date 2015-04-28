@@ -2,15 +2,18 @@ This Wiki captures information learned about Opendaylight (ODL) and branded ODL 
 
 #Brocade Vyatta Controller
 
-* vRouter 5600
+* General notes
+    * note 1
+    * note 2
+* vRouter 5600:  connecting/monitoring/configuring via BVC 
     * <note 1>
     * <note 2>
-* MLX 
+* MLX:  connecting/monitoring/configuring via BVC  
     * <note 1>
     * <note 2>
-* ICX
+* ICX:  connecting/monitoring/configuring via BVC 
     * <note 1>
     * <note 2>
-* VDX
+* VDX:  connecting/monitoring/configuring via BVC 
     * <note 1>
     * <note 2>
